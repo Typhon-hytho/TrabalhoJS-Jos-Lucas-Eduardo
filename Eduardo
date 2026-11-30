@@ -1,1 +1,93 @@
-console.log('Ola mundo!')
+// Trabalho NP2 — fluxo principal.
+// Utilize as funções de pedidos.js e relatorios.js neste arquivo.
+
+function iniciarSistema(){
+    let opcao;
+ do{
+    opcao = prompt(
+        "1.Cadastrar pedidos" +
+        "2.Listar pedidos" +
+        "3.Buscar pedidos" +
+        "4.Marcar o pedido como entregue ou não entregue" +
+        "5.Gerar resumo:" +
+        "6.Gerar resumo json" +
+        "Sair " +
+        "Escolha uma das opções"
+    )
+
+        switch(opcao) {
+    
+            case "1":
+                cadastrarPedido();
+            break;
+
+            case "2":
+                listarPedidos();
+            break;
+
+            case"3":
+                buscarPedido();
+            break;
+
+            case"4":
+                marcarEntregue();
+            break;
+
+            case"5":
+                gerarResumo();
+            break;
+
+            case"6":
+                gerarResumoJSON();
+            break;
+
+            case"0":
+            sair();
+            console.log("Sistema encerrado");
+            break;
+
+    }
+ }while(true);
+}
+
+
+function listarPedidos(){
+    if(pedidos.length === 0){
+        console.log("Nenhum pedido foi cadastrado.");
+        return
+    }
+}
+    function visualizarPediidos(pedidos){
+
+        console.log("Codigo:" + pedidos.codigo);
+        console.log("Cliente:" + pedidos.cliente);
+        console.log("Valor: R$" + pedidos.valor);
+        console.log("Entregue:" + pedidos.true);
+    // TODO: listar os pedidos cadastrados.
+}
+
+function exibirResumo() {
+   for(let i = 0; i < pedidos.length; i++){
+        console.log("Resumo dos pedidos", pedidos);
+
+   }
+    return pedidos;
+}
+
+function gerarResumoJSON() {
+    let resumo = gerarResumoJSON();
+    let json = Json.stringify(resumo, null);
+
+    console.log("----Resumo em Json----");
+    
+
+    // TODO: criar o objeto do resumo, converter com JSON.stringify() e exibir.
+}
+
+   
+
+
+
+
+
+
